@@ -1,0 +1,19 @@
+class Base
+{
+ public int i ,j;
+
+}
+class Derived extends Base
+{
+    public int x;
+}
+class RMDdemo1
+{
+    public static void main(String A[])
+    {
+        Base bp1 = new Base();          // non casting
+        Derived dp1 = new Derived();   // non casting
+        Base bp2 = new Derived();     // upcasting
+        Derived dp2 = new Base ();     // down casting   // error
+    }
+}

@@ -1,0 +1,18 @@
+interface Demo
+{
+    int no = 11 ;
+    void display();
+}
+class Hello implements Demo
+{
+      // Error
+}
+
+class Interfacedemo1
+{
+    public static void main(String A[])
+    {
+        Hello hobj = new Hello();   
+    }
+
+}
